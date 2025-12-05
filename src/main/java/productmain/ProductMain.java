@@ -28,7 +28,7 @@ public class ProductMain {
             switch (choice) {
                 case 1:
                     try {
-                        service.addProduct(products, sc);
+                        service.addProduct(products);
                     } catch (Exception e) {
                         System.out.println(e.getMessage());
                     }
@@ -40,7 +40,7 @@ public class ProductMain {
 
                 case 3:
                     try {
-                        service.updateStock(products, sc);
+                        service.updateStock(products);
                     } catch (Exception e) {
                         System.out.println(e.getMessage());
                     }
@@ -48,14 +48,14 @@ public class ProductMain {
 
                 case 4:
                     try {
-                        service.searchProduct(products, sc);
+                        service.searchProduct(products);
                     } catch (Exception e) {
                         System.out.println(e.getMessage());
                     }
                     break;
                 case 5:
                     try {
-                        service.deleteProduct(products, sc);
+                        service.deleteProduct(products);
                     } catch (Exception e) {
                         System.out.println(e.getMessage());
                     }
